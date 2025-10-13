@@ -81,7 +81,7 @@ export default function IA() {
           {/* Navegación con Link */}
           <nav style={{ display: "flex", flexDirection: "column", gap: "15px" }}>
             {/* Asegúrate de que este 'to' coincida con la ruta de tu Dashboard */}
-            <Link to="/inicio" style={navBtnStyle}>📊 Dashboard</Link> 
+            <Link to="/mi-progreso" style={navBtnStyle}>📊 Dashboard</Link> 
             <Link to="/chat-ia" style={{...navBtnStyle, background: '#e0f2f1', color: '#00796b'}}>💬 Chat con IA</Link>
             <Link to="/preguntas-diarias" style={navBtnStyle}>📝 Preguntas diarias</Link>
             <Link to="/perfil" style={navBtnStyle}>👤 Perfil</Link>

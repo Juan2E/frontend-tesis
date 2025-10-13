@@ -310,7 +310,7 @@ export default function Configuracion() {
             🌊 SoulSpace
           </h2>
           <nav style={{ display: "flex", flexDirection: "column", gap: "15px" }}>
-            <Link to="/inicio-empleado" style={navBtnStyle}>📊 Inicio</Link>
+            <Link to="/mi-progreso" style={navBtnStyle}>📊 Inicio</Link>
             <Link to="/chat-ia" style={navBtnStyle}>💬 Chat con IA</Link>
             <Link to="/preguntas-diarias" style={navBtnStyle}>📝 Preguntas diarias</Link>
             <Link to="/perfil" style={navBtnStyle}>👤 Perfil</Link>

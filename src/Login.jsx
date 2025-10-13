@@ -28,10 +28,13 @@ export default function Login({ setRol }) {
 
       if (res.data.status === "ok") {
         const usuarioLogueado = {
+          // 🚨 CORRECCIÓN: Se añade el ID del usuario, que es necesario para crear grupos
+          id: res.data.id, 
           usuario: res.data.usuario,
           rol: res.data.rol,
           token: res.data.token,
         };
+        // Ahora se guarda el ID en el localStorage
         localStorage.setItem("usuario", JSON.stringify(usuarioLogueado));
 
         setRol(res.data.rol);
@@ -39,7 +42,7 @@ export default function Login({ setRol }) {
 
         if (res.data.rol === "ADMIN") navigate("/crear-usuario");
         else if (res.data.rol === "EMPLEADO") navigate("/inicio-empleado");
-        else if (res.data.rol === "JEFE") navigate("/inicio-empleado");
+        else if (res.data.rol === "JEFE") navigate("/grupo-trabajo");
       } else {
         setMensaje("❌ Credenciales incorrectas");
       }
@@ -54,7 +57,7 @@ export default function Login({ setRol }) {
   return (
     <div
       style={{
-        position: "fixed", // ✅ se mantiene centrado aunque haya scroll
+        position: "fixed",
         top: 0,
         left: 0,
         width: "100%",

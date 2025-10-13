@@ -9,7 +9,12 @@ import Perfil from "./Perfil";
 import Progreso from "./Progreso";
 import Recursos from "./Recursos";
 import Tareas from "./Tarea";
-import Configuracion from "./Configuracion"; // ✅ IMPORTACIÓN
+import Configuracion from "./Configuracion"; 
+import GrupoTrabajo from "./GrupoTrabajo";
+import EstadisticasLlamadas from "./Llamada";
+import ReportesProductividad from "./Reportes";
+import EmployeeDashboard from "./Empleado.jsx"
+import AgendarSesiones from "./AgendarSesiones";
 
 function App() {
   const [rol, setRol] = useState(null);
@@ -90,6 +95,32 @@ function App() {
         <Route
           path="/configuracion"
           element={rol === "EMPLEADO" ? <Configuracion handleLogout={handleLogout} /> : <AccesoDenegado />}
+        />
+
+        <Route
+          path="/grupo-trabajo"
+          element={rol === "JEFE" ? <GrupoTrabajo handleLogout={handleLogout} /> : <AccesoDenegado />}
+        />
+
+        <Route
+          path="/sesiones"
+          element={rol === "JEFE" ? <AgendarSesiones  handleLogout={handleLogout} /> : <AccesoDenegado />}
+        />
+
+
+         <Route
+          path="/Llamada"
+          element={rol === "JEFE" ? <EstadisticasLlamadas handleLogout={handleLogout} /> : <AccesoDenegado />}
+        />
+
+         <Route
+          path="/Reporte"
+          element={rol === "JEFE" ? <ReportesProductividad handleLogout={handleLogout} /> : <AccesoDenegado />}
+        />
+
+        <Route
+          path="/empleado"
+          element={rol === "JEFE" ? <EmployeeDashboard handleLogout={handleLogout} /> : <AccesoDenegado />}
         />
 
         {/* PERFIL */}

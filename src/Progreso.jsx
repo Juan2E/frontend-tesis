@@ -48,7 +48,7 @@ export default function Progreso() {
             🌊 SoulSpace
           </h2>
           <nav style={{ display: "flex", flexDirection: "column", gap: "15px" }}>
-            <Link to="/dashboard" style={navBtnStyle}>📊 Dashboard</Link>
+            <Link to="/mi-progreso" style={navBtnStyle}>📊 Dashboard</Link>
             <Link to="/chat-ia" style={navBtnStyle}>💬 Chat con IA</Link>
             <Link to="/preguntas-diarias" style={navBtnStyle}>📝 Preguntas diarias</Link>
             <Link to="/perfil" style={navBtnStyle}>👤 Perfil</Link>
